@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SWEEP DEBT — every sweep melts the ice your next stone must cross</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #0d1626; }
+  #game { position: fixed; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; }
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<canvas id="game" aria-label="SWEEP DEBT curling: call draw, takeout or guard with keys 1 to 3, aim with arrow keys or mouse, set weight, release with space, then hold space to sweep. Sweeping extends your stone but melts the ice, and every later stone crossing the melt slows and wobbles. Ten ends, eight stones a side, six rival skips."></canvas>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
